@@ -1,5 +1,7 @@
 # DSH Computer Use
 
+[English](README.md) | **中文**
+
 给 DeepSeek Harness 使用的本机 Windows MCP 服务，作为 DSH 现有 `desktop-control` 原型的可替换增强版。它只操作普通桌面窗口，不修改 DSH 程序本身。
 
 ## 能力
@@ -57,3 +59,9 @@
 - UI Automation 的可用程度由目标应用决定。若控件树缺失或截图不可靠，应停止自动点击，让用户接管该应用。
 
 此交付包含源码和安装说明。没有将文件写入 `E:\DSH`，也没有启动或执行这份新服务。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
+
+作者：LUNAYS
