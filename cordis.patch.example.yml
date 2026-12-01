@@ -1,0 +1,12 @@
+# Add this block to the target DSH profile's cordis.patch.yml when the MCP
+# server is not already registered. Keep only one mcp-desktop-control entry.
+- insert:
+    - id: mcp-desktop-control
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: desktop-control
+        transport: stdio
+        command: 'C:\Program Files\nodejs\node.exe'
+        args:
+          - 'E:\DSH\home\mcp\desktop-control.mjs'
+        toolCallTimeoutMs: 120000
