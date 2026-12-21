@@ -62,4 +62,4 @@ This delivery contains source code and installation notes. It did not write file
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).

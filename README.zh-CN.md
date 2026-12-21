@@ -62,6 +62,6 @@
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MIT + NO CLAUDE 许可（MITNC-1.0），见 [LICENSE](LICENSE)。
 
 作者：LUNAYS
