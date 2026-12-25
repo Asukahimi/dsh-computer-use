@@ -62,4 +62,4 @@ This delivery contains source code and installation notes. It did not write file
 
 ## License
 
-MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
+GNU Affero General Public License v3.0 (AGPL-3.0) — see [LICENSE](LICENSE).
